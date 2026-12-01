@@ -1,2 +1,2 @@
 こんにちは
-![紅葉](./momiji.jpg)
+![紅葉](momiji.JPG)
